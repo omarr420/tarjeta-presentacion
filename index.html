@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCard IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="main-header">
+            <img src="images/logo.png" alt="Logo ConnectCard" id="logo">
+            
+            <nav class="context-nav">
+                <button id="btn-social" class="btn active">Perfil Social</button>
+                <button id="btn-profesional" class="btn">Perfil Profesional</button>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Bienvenido a ConnectCard IA</h2>
+            <p>Tu tarjeta de presentación inteligente. Selecciona un contexto arriba para ver cómo cambiaría tu información.</p>
+
+            <div id="perfil-social" class="profile-card">
+                <h3>Contexto: Fiesta / Social</h3>
+                <p><strong>Pasatiempos:</strong> Senderismo, Cine, Desarrollo de Videojuegos.</p>
+                <p><strong>Redes Sociales:</strong> @omar_real_sol</p>
+                <p><strong>En lo que ando:</strong> ¡Aprendiendo a desplegar apps en la nube!</p>
+            </div>
+            
+            <div id="perfil-profesional" class="profile-card hidden">
+                <h3>Contexto: Conferencia / Profesional</h3>
+                <p><strong>Empresa:</strong> Estudiante en</p>
+                <p><strong>Rol:</strong> Desarrollador de Software Jr.</p>
+                <p><strong>LinkedIn:</strong> /in/mi-perfil-linkedin</p>
+            </div>
+
+            <hr>
+
+            <h3>Video de Demostración</h3>
+            <div class="video-responsive-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/qbucBrZFfiE?si=l3OGGUpXPeFmRNV5"
+                    title="Video de demostración del servicio" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p><strong>Curso:</strong> Conceptualización de servicios en la nube</p>
+            <p><strong>Nombre: Jose Omar Real Solano</strong></p>
+            <p><strong>Código: 214163778</strong></p>
+            <p><strong>Contacto:</strong> [omarsoreyal@gmail.com]</p>
+        </footer>
+
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
